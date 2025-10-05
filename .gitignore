@@ -1,0 +1,44 @@
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.DS_Store
+
+# Backend / Python
+backend/venv/
+**/__pycache__/
+**/*.py[cod]
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Env files
+*.env
+*.env.*
+backend/.env
+
+# Logs & coverage
+logs/
+*.log
+coverage/
+coverage.*
+.nyc_output/
+
+# Build artifacts
+dist/
+build/
+*.tmp
+tmp/
+temp/
+
+# App caches
+backend/data/tts-cache/
+backend/data/tmp/
+
+# OS/editor
+.DS_Store
+.idea/
+Thumbs.db
+config.bat
