@@ -15,7 +15,6 @@ backend/venv/
 .ruff_cache/
 
 # Env files
-.env
 *.env
 *.env.*
 backend/.env
@@ -41,5 +40,5 @@ backend/data/tmp/
 # OS/editor
 .DS_Store
 .idea/
-.vscode/
 Thumbs.db
+config.bat
